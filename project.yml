@@ -1,0 +1,42 @@
+name: DuoPhoton
+options:
+  bundleIdPrefix: swift.ide
+  deploymentTarget:
+    iOS: "27.1"
+  xcodeVersion: "27.1"
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    CODE_SIGN_STYLE: Automatic
+    TARGETED_DEVICE_FAMILY: "1"
+targets:
+  DuoPhoton:
+    type: application
+    platform: iOS
+    deploymentTarget: "27.1"
+    sources:
+      - path: Sources
+      - path: Resources/Assets.xcassets
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: DuoPhoton
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "20"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSCameraUsageDescription: "DuoPhoton uses the rear and outer cameras for dual-wing light-field bokeh, spatial 3D capture, and 14-bit Bayer RAW photography."
+        NSMotionUsageDescription: "DuoPhoton uses 100 Hz gyroscope and accelerometer telemetry for zero-velocity shutter gating and interactive 3D parallax tilt."
+        NSPhotoLibraryAddUsageDescription: "DuoPhoton saves HDR JPEG XL photos, spatial HEIC photos, and MV-HEVC spatial videos to your Photos library."
+        NSPhotoLibraryUsageDescription: "DuoPhoton saves captured photos and spatial videos to your Photos library."
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: swift.ide.DuoPhoton
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_STRICT_CONCURRENCY: complete

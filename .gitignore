@@ -1,0 +1,15 @@
+# Build outputs and generated project files
+build/
+DerivedData/
+DuoPhoton.xcodeproj/
+*.xcarchive
+*.ipa
+*.dSYM
+
+# Local signing and user settings
+Local.xcconfig
+xcuserdata/
+*.xcuserdatad
+
+# macOS metadata
+.DS_Store
